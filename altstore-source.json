@@ -10,6 +10,15 @@
       "bundleIdentifier": "org.SparkyApps.SparkyFitnessMobile1.dev",
       "versions": [
         {
+          "version": "1.13.2",
+          "buildVersion": "12",
+          "date": "2026-12-25T10:30:28Z",
+          "localizedDescription": "Build 12 from commit ab03147.",
+          "downloadURL": "https://github.com/tonydarcy/sparkyfitness-builds/releases/download/ios-build-12/sparkyfitness-dev-1.13.2-ab03147.ipa",
+          "size": 47592262,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.12.1",
           "buildVersion": "11",
           "date": "2026-11-29T10:45:40Z",
@@ -43,15 +52,6 @@
           "localizedDescription": "Build 8 from commit 9800015.",
           "downloadURL": "https://github.com/tonydarcy/sparkyfitness-builds/releases/download/ios-build-8/sparkyfitness-dev-1.12.1-9800015.ipa",
           "size": 44954818,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "1.12.1",
-          "buildVersion": "7",
-          "date": "2026-11-19T00:17:13Z",
-          "localizedDescription": "Build 7 from commit cca7020.",
-          "downloadURL": "https://github.com/tonydarcy/sparkyfitness-builds/releases/download/ios-build-7/sparkyfitness-dev-1.12.1-cca7020.ipa",
-          "size": 40945134,
           "minOSVersion": "16.4"
         }
       ],
