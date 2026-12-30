@@ -11,6 +11,15 @@
       "versions": [
         {
           "version": "1.13.2",
+          "buildVersion": "15",
+          "date": "2026-12-30T09:53:54Z",
+          "localizedDescription": "Build 15 from commit f581740.",
+          "downloadURL": "https://github.com/tonydarcy/sparkyfitness-builds/releases/download/ios-build-15/sparkyfitness-dev-1.13.2-f581740.ipa",
+          "size": 47593482,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "1.13.2",
           "buildVersion": "12",
           "date": "2026-12-25T10:30:28Z",
           "localizedDescription": "Build 12 from commit ab03147.",
@@ -43,15 +52,6 @@
           "localizedDescription": "Build 9 from commit d3b6be8.",
           "downloadURL": "https://github.com/tonydarcy/sparkyfitness-builds/releases/download/ios-build-9/sparkyfitness-dev-1.12.1-d3b6be8.ipa",
           "size": 45049196,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "1.12.1",
-          "buildVersion": "8",
-          "date": "2026-11-23T03:35:22Z",
-          "localizedDescription": "Build 8 from commit 9800015.",
-          "downloadURL": "https://github.com/tonydarcy/sparkyfitness-builds/releases/download/ios-build-8/sparkyfitness-dev-1.12.1-9800015.ipa",
-          "size": 44954818,
           "minOSVersion": "16.4"
         }
       ],
